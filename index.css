@@ -1,0 +1,53 @@
+body {
+  font-family: "Playpen Sans", "Noto Sans TC", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+}
+
+/* cart */
+.quantity-input {
+  width: 45px;
+  /* pointer-events: none; */
+}
+.cart-table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.cart-table th,
+.cart-table td {
+  vertical-align: middle;
+}
+
+td.product-name {
+  white-space: normal; /* 文字可換行 */
+  text-align: center;
+}
+
+td.fixed {
+  white-space: nowrap; /* 固定欄位不換行 */
+  text-align: center;
+}
+
+/* service */
+.service-card {
+  border: none;
+  border-radius: 24px;
+  padding: 10px;
+  background: #ffffff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
